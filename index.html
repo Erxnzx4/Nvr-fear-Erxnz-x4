@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>ERXNZ: TRAP DEVIL</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="hud" class="hid"><span id="hl"></span><span id="hc"></span><span id="ht"></span><button id="bp">II</button></div>
+<div id="ctl" class="hid"><div><button id="bl">&#9664;</button><button id="br">&#9654;</button></div><button id="bj">JUMP</button></div>
+<div id="menu" class="ov">
+  <h1>ERXNZ<span>TRAP DEVIL</span></h1>
+  <button id="mPlay" class="hot">PLAY</button><button id="mLvl">LEVEL SELECT</button><button id="mSet">SETTINGS</button><button id="mCred">CREDITS</button>
+</div>
+<div id="lvls" class="ov hid"><h2>LEVEL SELECT</h2><div id="grid"></div><button id="lb">BACK</button></div>
+<div id="set" class="ov hid"><h2>SETTINGS</h2>
+  <button id="tMus"></button><button id="tSfx"></button>
+  <label>Volume <input id="vol" type="range" min="0" max="1" step=".05"></label>
+  <button id="rst">RESET PROGRESS</button><button id="sb">BACK</button></div>
+<div id="cred" class="ov hid"><h2>CREDITS</h2><p>ERXNZ: TRAP DEVIL<br>Game by Erxnz X4<br>Code written with Claude<br>All art and sound are drawn and generated live.</p><button id="cb">BACK</button></div>
+<div id="pause" class="ov hid"><h2>PAUSED</h2><button id="pR" class="hot">RESUME</button><button id="pT">RESTART</button><button id="pM">MENU</button></div>
+<div id="done" class="ov hid"><h2 id="dh"></h2><p id="dt"></p><button id="dN" class="hot">NEXT LEVEL</button><button id="dT">RETRY</button><button id="dM">MENU</button></div>
+<div id="rot">Rotate your phone to landscape</div>
+<script src="game.js"></script>
+</body>
+</html>
